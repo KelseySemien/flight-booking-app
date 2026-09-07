@@ -1,0 +1,10 @@
+<web-app>
+    <servlet>
+        <servlet-name>FlightSearchServlet</servlet-name>
+        <servlet-class>FlightSearchServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>FlightSearchServlet</servlet-name>
+        <url-pattern>/search</url-pattern>
+    </servlet-mapping>
+</web-app>
