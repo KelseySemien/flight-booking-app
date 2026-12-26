@@ -26,7 +26,8 @@ bin/
 .vscode/
 
 ### Mac OS ###
-.DS_Store._*
+.DS_Store
+._*
 .env
 __pycache__/
 *.pyc
