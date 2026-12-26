@@ -62,4 +62,4 @@ Integrate a payment gateway.
 Store user credentials in a database instead of an XML file for better security.
 
 📄 License
-This project is for educational purposes only.
+Released under the MIT License. See [LICENSE](LICENSE). Built as a coursework project.
